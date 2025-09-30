@@ -1,0 +1,5 @@
+services:
+  - type: worker
+    name: ncku-announcement-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
